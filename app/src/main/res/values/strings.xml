@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PracticalTest-01</string>
+    <string name="navigate_to_secondary_activity">navigate\n</string>
+    <string name="zero">zero_\n</string>
+    <string name="press_me">press_me\n</string>
+    <string name="press_me_too">press_me_too</string>
+</resources>
