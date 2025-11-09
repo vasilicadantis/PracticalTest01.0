@@ -82,7 +82,7 @@ public class PracticalTest01MainActivity extends AppCompatActivity {
         pressMeTooButton.setOnClickListener(buttonClickListener);
 
         // We only set the initial values to 0 if the activity is being created for the first time.
-        // If savedInstanceState is not null, it means the activity is being restored,
+        // If InstanceState is not null, it means the activity is being restored,
         // and the onRestoreInstanceState() method will handle populating the fields.
         if (savedInstanceState != null) {
             if (savedInstanceState.containsKey(Constants.LEFT_COUNT)) {
